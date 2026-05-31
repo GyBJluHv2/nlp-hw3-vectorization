@@ -1,0 +1,66 @@
+{
+  "names": [
+    "space_missions.txt",
+    "space_observatories.txt",
+    "kitchen_bread.txt",
+    "kitchen_soup.txt"
+  ],
+  "matrix": [
+    [
+      1.0,
+      0.0822834550564256,
+      0.05055821544577365,
+      0.03706434332850649
+    ],
+    [
+      0.0822834550564256,
+      1.0,
+      0.052721517027099735,
+      0.03874824857145524
+    ],
+    [
+      0.05055821544577365,
+      0.052721517027099735,
+      1.0,
+      0.08753075051699606
+    ],
+    [
+      0.03706434332850649,
+      0.03874824857145524,
+      0.08753075051699606,
+      1.0
+    ]
+  ],
+  "pairs": [
+    {
+      "text_a": "kitchen_bread.txt",
+      "text_b": "kitchen_soup.txt",
+      "cosine": 0.08753075051699606
+    },
+    {
+      "text_a": "space_missions.txt",
+      "text_b": "space_observatories.txt",
+      "cosine": 0.0822834550564256
+    },
+    {
+      "text_a": "space_observatories.txt",
+      "text_b": "kitchen_bread.txt",
+      "cosine": 0.052721517027099735
+    },
+    {
+      "text_a": "space_missions.txt",
+      "text_b": "kitchen_bread.txt",
+      "cosine": 0.05055821544577365
+    },
+    {
+      "text_a": "space_observatories.txt",
+      "text_b": "kitchen_soup.txt",
+      "cosine": 0.03874824857145524
+    },
+    {
+      "text_a": "space_missions.txt",
+      "text_b": "kitchen_soup.txt",
+      "cosine": 0.03706434332850649
+    }
+  ]
+}
